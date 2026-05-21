@@ -47,7 +47,7 @@ bot_universal/
 
 1. **Clone o repositório**
 ```bash
-git clone https://github.com/MarcoosDev/ChatBot_WhatsApp_Python-.git
+git clone  https://github.com/MarcoosDev/ChatBot-WhatsApp-Python.git
 cd bot_universal
 ```
 
