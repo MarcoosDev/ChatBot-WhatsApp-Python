@@ -1,0 +1,1 @@
+from .agendar_messages import EXEMPLE_MENSSAGE
